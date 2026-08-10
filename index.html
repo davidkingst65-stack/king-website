@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adire Heritage Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header Navbar -->
+<header class="navbar">
+    <h1 class="logo">Adire Heritage</h1>
+    <div class="cart-icon" onclick="toggleCart()">
+        🛒 <span id="cart-count">0</span>
+    </div>
+</header>
+
+<!-- Main Storefront Grid (Exactly 20 Items) -->
+<main class="store-grid">
+
+    <!-- Row 1 -->
+    <div class="product-card">
+        <img src="fabric1.jpg" alt="Fabric 1">
+        <h3>Classic Indigo</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Classic Indigo', 25000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="fabric2.jpg" alt="Fabric 2">
+        <h3>Sunset Eleko</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Sunset Eleko', 25000)">Add to Cart</button>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="product-card">
+        <img src="fabric3.jpg" alt="Fabric 3">
+        <h3>Alabere Silk</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Alabere Silk', 25000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="fabric4.jpg" alt="Fabric 4">
+        <h3>Oniko Design</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Oniko Design', 25000)">Add to Cart</button>
+    </div>
+
+    <!-- Row 3 -->
+    <div class="product-card">
+        <img src="fabric5.jpg" alt="Fabric 5">
+        <h3>Aroba Luxury</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Aroba Luxury', 25000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="fabric6.jpg" alt="Fabric 6">
+        <h3>Eko Heritage</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Eko Heritage', 25000)">Add to Cart</button>
+    </div>
+
+    <!-- Row 4 -->
+    <div class="product-card">
+        <img src="fabric7.jpg" alt="Fabric 7">
+        <h3>Lace Border</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Lace Border', 25000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="fabric8.jpg" alt="Fabric 8">
+        <h3>Gold Embossed</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Gold Embossed', 25000)">Add to Cart</button>
+    </div>
+
+    <!-- Row 5 -->
+    <div class="product-card">
+        <img src="fabric9.jpg" alt="Fabric 9">
+        <h3>Traditional Tie</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Traditional Tie', 25000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="fabric10.jpg" alt="Fabric 10">
+        <h3>Modern Kampala</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Modern Kampala', 25000)">Add to Cart</button>
+    </div>
+
+    <!-- Row 6 -->
+    <div class="product-card">
+        <img src="fabric11.jpg" alt="Fabric 11">
+        <h3>Royal Brocade</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Royal Brocade', 25000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="fabric12.jpg" alt="Fabric 12">
+        <h3>Vintage Indigo</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Vintage Indigo', 25000)">Add to Cart</button>
+    </div>
+
+    <!-- Row 7 -->
+    <div class="product-card">
+        <img src="fabric13.jpg" alt="Fabric 13">
+        <h3>Abstract Splash</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Abstract Splash', 25000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="fabric14.jpg" alt="Fabric 14">
+        <h3>Premium Cotton</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Premium Cotton', 25000)">Add to Cart</button>
+    </div>
+
+    <!-- Row 8 -->
+    <div class="product-card">
+        <img src="fabric15.jpg" alt="Fabric 15">
+        <h3>Velvet Touch</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Velvet Touch', 25000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="fabric16.jpg" alt="Fabric 16">
+        <h3>Spiral Spiral</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Spiral Spiral', 25000)">Add to Cart</button>
+    </div>
+
+    <!-- Row 9 -->
+    <div class="product-card">
+        <img src="fabric17.jpg" alt="Fabric 17">
+        <h3>Ocean Wave</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Ocean Wave', 25000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="fabric18.jpg" alt="Fabric 18">
+        <h3>Sunburst Eleko</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Sunburst Eleko', 25000)">Add to Cart</button>
+    </div>
+
+    <!-- Row 10 -->
+    <div class="product-card">
+        <img src="fabric19.jpg" alt="Fabric 19">
+        <h3>Imperial Silk</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Imperial Silk', 25000)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="fabric20.jpg" alt="Fabric 20">
+        <h3>Heritage Special</h3>
+        <p class="price">₦25,000</p>
+        <button class="add-btn" onclick="addToCart('Heritage Special', 25000)">Add to Cart</button>
+    </div>
+
+</main>
+
+<!-- Hidden Shopping Cart Sidebar Panel -->
+<div id="cart-panel" class="cart-panel">
+    <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button class="close-btn" onclick="toggleCart()">X</button>
+    </div>
+    <div id="cart-items" class="cart-items-list">
+        <p class="empty-msg">Your cart is empty</p>
+    </div>
+    <div class="cart-footer">
+        <h3>Total: ₦<span id="cart-total">0</span></h3>
+        <button class="checkout-btn" onclick="startPayment()">Pay Now</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
